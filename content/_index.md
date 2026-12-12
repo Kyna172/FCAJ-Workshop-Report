@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **Major:** Information Assurance
 
-&emsp; **Class:** FCAJ - FPT - Season 4
+&emsp; **Class:** OJT202
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
